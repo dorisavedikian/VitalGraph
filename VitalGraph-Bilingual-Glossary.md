@@ -12,21 +12,7 @@ The `person:` prefix denotes `https://w3id.org/MON/person.owl#`, and `foaf:` den
 
 Armenian labels use `rdfs:label` with the `@hy` language tag.
 
-## Armenian label review
-
-All 65 Armenian labels are **Draft** proposals for Hrayr to review. They are not approved translations. The drafts use Eastern Armenian as a starting point.
-
-Compare each proposed Armenian label with its English label, source definition, and VitalGraph notes. Check spelling, word choice, meaning in context, and consistency with related terms. Read object-property labels as connections from a subject to an object, and check that inverse properties express the reverse relationship. Preserve present and past meanings where the English label includes "has or had" or "is or was".
-
-Discuss suggested corrections and uncertain terms in [Issue #1](https://github.com/dorisavedikian/VitalGraph/issues/1). Keep the review status as **Draft** during discussion; change it to **Reviewed** only after the wording is agreed. This glossary review covers core-model terms, not instance-data labels. Armenian definitions are not being prepared for the graph.
-
-Terms needing particular attention:
-
-- `rico:Agent`, `rico:Thing`, `rico:Record`, and `rico:RecordResource`: check the proposed words against the broad ontology definitions, rather than everyday meanings alone.
-- `rico:Appellation`, `rico:Name`, and `rico:name`: check whether the proposed wording makes their related meanings clear.
-- `person:Sex` and `person:hasGender`: review the terminology against the source model, which names the property "has gender" but connects it to `person:Sex`.
-- `rico:hasOrHadSubject` and `rico:isOrWasSubjectOf`: "subject" means what a record is about, rather than a grammatical subject.
-- `ncit:C28554`: the draft **Մահացած** follows NCIt's English label **Dead**. Discuss whether the event display instead needs **Մահ** (Death); the existing English label, definition, and usage notes are retained for comparison.
+Armenian labels are draft translations pending review. See [Issue #1](https://github.com/dorisavedikian/VitalGraph/issues/1) for the review process and discussion.
 
 ## Classes
 
