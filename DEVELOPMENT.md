@@ -46,7 +46,7 @@ Investigate records concerning my father and paternal grandparents, including re
 
 - [Syrian civil-document guide](https://syriaishome.org/en/documents-and-legal/)
 - [Syrian Ministry of Foreign Affairs and Expatriates](https://mofaex.gov.sy/en/services/استخراج-وثيقة-أحوال-مدنية)
-- [Forty Martyrs Armenian Cathedral in Aleppo, Syria)](https://en.wikipedia.org/wiki/Forty_Martyrs_Cathedral)
+- [Forty Martyrs Armenian Cathedral in Aleppo, Syria](https://en.wikipedia.org/wiki/Forty_Martyrs_Cathedral)
 - [Lebanese Embassy](https://lebanonembassyus.org)
 - [Armenian Prelacy of Lebanon certificate services](https://armprelacylb.org)
 
